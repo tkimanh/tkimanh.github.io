@@ -32,7 +32,7 @@
         <div class="hero-copy">
           <p class="hero-kicker">COMPRENDRE. STRUCTURER. FAIRE AVANCER.</p>
           <h1>Du besoin<br>métier à la <span class="accent-word">solution<span class="asterisk">✳</span></span></h1>
-          <p class="hero-lead">Je suis <strong>Kim-Anh Tran</strong>, Business Analyst technique. Je fais le lien entre les enjeux métier, les équipes techniques et les solutions concrètes.</p>
+          <p class="hero-lead" data-cms="hero_lead">Je suis <strong>Kim-Anh Tran</strong>, Business Analyst technique. Je fais le lien entre les enjeux métier, les équipes techniques et les solutions concrètes.</p>
           <div class="hero-actions"><a class="button button-lime" href="#realisations">Découvrir mes réalisations <span>↘</span></a><a class="text-link" href="#profil">En savoir plus <span>↓</span></a></div>
         </div>
         <div class="hero-art" aria-label="Composition graphique abstraite">
@@ -50,7 +50,7 @@
       <div class="section-heading"><span class="eyebrow">02 — PROFIL</span><span class="section-note">UN PROFIL À LA CROISÉE DU MÉTIER ET DE LA TECHNIQUE</span></div>
       <div class="profile-grid">
         <div><h2>J'aime faire<br>le <span class="accent-underline">lien.</span></h2><div class="profile-marker">BA / TECH / PRODUIT</div></div>
-        <div class="profile-text"><p class="large-copy">Mon parcours en informatique m'a donné une double lecture : comprendre les contraintes techniques et garder le cap sur l'usage.</p><p>Au fil de mes expériences, j'ai travaillé sur l'analyse de besoins, la rédaction de spécifications et de user stories, la modélisation de processus, le suivi de backlog, le chiffrage et la recette fonctionnelle.</p><p>J'apprécie particulièrement les environnements où il faut écouter, poser les bonnes questions, organiser l'information et faciliter la collaboration entre interlocuteurs.</p><div class="profile-facts"><div><strong>4 ans</strong><span>de parcours en informatique<br>et projets numériques</span></div><div><strong>Bac+5</strong><span>formation informatique<br>et développement web</span></div><div><strong>Bordeaux</strong><span>et sa métropole</span></div></div></div>
+        <div class="profile-text"><p class="large-copy" data-cms="profile_lead">Mon parcours en informatique m'a donné une double lecture : comprendre les contraintes techniques et garder le cap sur l'usage.</p><p data-cms="profile_paragraph_1">Au fil de mes expériences, j'ai travaillé sur l'analyse de besoins, la rédaction de spécifications et de user stories, la modélisation de processus, le suivi de backlog, le chiffrage et la recette fonctionnelle.</p><p data-cms="profile_paragraph_2">J'apprécie particulièrement les environnements où il faut écouter, poser les bonnes questions, organiser l'information et faciliter la collaboration entre interlocuteurs.</p><div class="profile-facts"><div><strong>4 ans</strong><span>de parcours en informatique<br>et projets numériques</span></div><div><strong>Bac+5</strong><span>formation informatique<br>et développement web</span></div><div><strong>Bordeaux</strong><span>et sa métropole</span></div></div></div>
       </div>
     </section>
 
@@ -92,10 +92,24 @@
       </div>
     </section>
 
-    <section class="contact-section" id="contact"><div class="section-shell contact-inner"><span class="eyebrow">ET MAINTENANT ?</span><h2>Un besoin à<br><span>clarifier ?</span></h2><p>Vous cherchez un profil capable de faire le lien entre les équipes métier et techniques ? Échangeons.</p><a class="button button-lime" href="https://www.linkedin.com/in/kim-anh-tran-cdi-bordeaux/" target="_blank" rel="noopener noreferrer">Me contacter sur LinkedIn <span>↗</span></a><div class="contact-orbit">LET'S<br>CONNECT</div></div></section>
+    <section class="contact-section" id="contact"><div class="section-shell contact-inner"><span class="eyebrow">ET MAINTENANT ?</span><h2>Un besoin à<br><span>clarifier ?</span></h2><p data-cms="contact_text">Vous cherchez un profil capable de faire le lien entre les équipes métier et techniques ? Échangeons.</p><a class="button button-lime" href="https://www.linkedin.com/in/kim-anh-tran-cdi-bordeaux/" data-cms-link="linkedin_url" target="_blank" rel="noopener noreferrer">Me contacter sur LinkedIn <span>↗</span></a><div class="contact-orbit">LET'S<br>CONNECT</div></div></section>
   </main>
 
-  <footer class="site-footer"><a class="brand footer-brand" href="#accueil"><span class="brand-mark">KT</span><span>KIM-ANH TRAN<span class="brand-sub">BUSINESS ANALYST TECHNIQUE</span></span></a><div class="footer-links"><a href="https://www.linkedin.com/in/kim-anh-tran-cdi-bordeaux/" target="_blank" rel="noopener noreferrer">LinkedIn ↗</a><a href="https://github.com/tkimanh" target="_blank" rel="noopener noreferrer">GitHub ↗</a><a href="#accueil">Retour en haut ↑</a></div><small>© <span id="year">2026</span> Kim-Anh Tran · Portfolio</small></footer>
+  <footer class="site-footer"><a class="brand footer-brand" href="#accueil"><span class="brand-mark">KT</span><span>KIM-ANH TRAN<span class="brand-sub">BUSINESS ANALYST TECHNIQUE</span></span></a><div class="footer-links"><a href="https://www.linkedin.com/in/kim-anh-tran-cdi-bordeaux/" target="_blank" rel="noopener noreferrer">LinkedIn ↗</a><a href="https://github.com/tkimanh" data-cms-link="github_url" target="_blank" rel="noopener noreferrer">GitHub ↗</a><a href="#accueil">Retour en haut ↑</a></div><small>© <span id="year">2026</span> Kim-Anh Tran · Portfolio</small></footer>
+
+  <script>
+    fetch('content/site.json?v=1').then(response => response.ok ? response.json() : null).then(content => {
+      if (!content) return;
+      document.querySelectorAll('[data-cms]').forEach(node => {
+        const key = node.dataset.cms;
+        if (typeof content[key] === 'string') node.textContent = content[key];
+      });
+      document.querySelectorAll('[data-cms-link]').forEach(node => {
+        const key = node.dataset.cmsLink;
+        if (typeof content[key] === 'string' && content[key].startsWith('https://')) node.href = content[key];
+      });
+    }).catch(() => {});
+  </script>
   <script>
     const toggle = document.querySelector('.menu-toggle');
     const nav = document.querySelector('.main-nav');
