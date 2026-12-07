@@ -1,0 +1,29 @@
+backend:
+  name: github
+  repo: tkimanh/tkimanh.github.io
+  branch: portfolio-bold-preview
+  auth_methods:
+    - token
+
+media_folder: assets/uploads
+public_folder: /assets/uploads
+
+locale: fr
+site_url: https://tkimanh.github.io
+
+collections:
+  - name: site
+    label: Contenu du portfolio
+    files:
+      - name: settings
+        label: Textes et liens principaux
+        file: content/site.json
+        format: json
+        fields:
+          - { name: hero_lead, label: Introduction de l'accueil, widget: text }
+          - { name: profile_lead, label: Accroche de la section Profil, widget: text }
+          - { name: profile_paragraph_1, label: Profil — paragraphe 1, widget: text }
+          - { name: profile_paragraph_2, label: Profil — paragraphe 2, widget: text }
+          - { name: linkedin_url, label: URL LinkedIn, widget: string }
+          - { name: github_url, label: URL GitHub, widget: string }
+          - { name: contact_text, label: Texte de contact, widget: text }
