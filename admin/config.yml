@@ -1,7 +1,7 @@
 backend:
   name: github
   repo: tkimanh/tkimanh.github.io
-  branch: portfolio-bold-preview
+  branch: main
   auth_methods:
     - token
 
