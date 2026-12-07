@@ -42,3 +42,16 @@ collections:
           - { name: temma_title, label: Projet Temma — titre, widget: string }
           - { name: temma_description, label: Projet Temma — description, widget: text }
           - { name: leisure_text, label: Loisirs et centres d'intérêt, widget: text }
+          - { name: presca_intro, label: presca intro, widget: text }
+          - { name: presca_mail_objective, label: presca mail objective, widget: text }
+          - { name: presca_mail_tasks, label: presca mail tasks, widget: text }
+          - { name: presca_mail_result, label: presca mail result, widget: text }
+          - { name: presca_mail_rex, label: presca mail rex, widget: text }
+          - { name: presca_rse_objective, label: presca rse objective, widget: text }
+          - { name: presca_rse_tasks, label: presca rse tasks, widget: text }
+          - { name: presca_rse_rex, label: presca rse rex, widget: text }
+          - { name: logus_description, label: logus description, widget: text }
+          - { name: logus_tasks, label: logus tasks, widget: text }
+          - { name: addeo_objective, label: addeo objective, widget: text }
+          - { name: addeo_tasks, label: addeo tasks, widget: text }
+          - { name: addeo_rex, label: addeo rex, widget: text }
