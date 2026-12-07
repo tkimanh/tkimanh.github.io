@@ -19,5 +19,18 @@
   "runic_description": "Contribution à la partie administrable, aux maquettes Figma, à la charte graphique et à la documentation de conception.",
   "temma_title": "Temma",
   "temma_description": "Travail sur l'interface, les maquettes et des activités de gestion de projet : impact mapping et story mapping.",
-  "leisure_text": "Le dessin, la photographie et les projets créatifs nourrissent mon sens de l'observation, de la composition et de l'expérience utilisateur. J'aime aussi rendre les sujets accessibles et aider les autres à s'orienter."
+  "leisure_text": "Le dessin, la photographie et les projets créatifs nourrissent mon sens de l'observation, de la composition et de l'expérience utilisateur. J'aime aussi rendre les sujets accessibles et aider les autres à s'orienter.",
+  "presca_intro": "Contribution à l'évolution d'un outil métier utilisé par plus de 500 entreprises. Deux projets majeurs illustrent mon intervention, de la structuration du besoin jusqu'aux tests et à l'évolution de la plateforme.",
+  "presca_mail_objective": "Catégoriser et simplifier l'envoi de mails sur la plateforme Capi Consult.",
+  "presca_mail_tasks": "Inventorier et catégoriser l'ensemble des mails envoyés par la plateforme\nAjouter des champs destinataires dans la fiche agence selon la catégorie de mail associée\nDéfinir des paramètres conventionnels pour chaque type de mail",
+  "presca_mail_result": "Une meilleure gestion des mails pour les agences.",
+  "presca_mail_rex": "Prise en main du service de mailing de Symfony et réalisation de tests d'usage à grande échelle.",
+  "presca_rse_objective": "Développer un module permettant d'évaluer et de structurer une maturité RSE.",
+  "presca_rse_tasks": "Rédiger un cahier des charges complet : étude de marché, communication, charte éditoriale, marketing, maquettes, choix technologiques, expression des besoins, cahiers fonctionnel et technique\nDécouper les fonctionnalités en versions et organiser les tâches dans Notion avec chiffrage\nRédiger un cahier de tests d'usage\nPlanifier et animer des réunions mensuelles de débriefing en visioconférence\nRéaliser les tests sur les environnements local, développement et staging\nDévelopper les fonctionnalités au fil des versions",
+  "presca_rse_rex": "Force de proposition, relationnel, gestion de projet et prise de décision.",
+  "logus_description": "Intervention sur une solution utilisée par plus de 100 structures, avec une attention portée à la compréhension des demandes et à la fiabilité des corrections.",
+  "logus_tasks": "Analyse et qualification des anomalies\nCorrections et vérifications fonctionnelles\nPrise en compte des usages propres au secteur",
+  "addeo_objective": "Automatiser des scripts pour gagner du temps et générer une base de données à partir de données traitées.",
+  "addeo_tasks": "Remettre en fonctionnement le processus de récupération des nouvelles données depuis différentes sources\nAutomatiser la récupération et l'ajout des données dans une base de données\nGénérer des racines et des lemmes avec la bibliothèque Python FrenchLefffLemmatizer\nRestituer les données dans un tableau de bord avec Vue.js et Vuetify",
+  "addeo_rex": "Automatisation de scripts, débogage en Python et traitement de données à grande échelle."
 }
