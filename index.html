@@ -89,7 +89,7 @@
           <article><span class="timeline-date">FORMATION</span><div><h3>Licence professionnelle DAWIN</h3><p>IUT de Bordeaux · 2021–2022</p><span>Développement d'applications web et mobiles, bases de données et gestion de projet.</span></div></article>
           <article><span class="timeline-date">FORMATION</span><div><h3>DUT Informatique</h3><p>IUT de Bordeaux · 2019–2021</p><span>Programmation, bases de données, conception d'interfaces et travail en équipe.</span></div></article>
         </div>
-        <div class="beyond"><div><span class="eyebrow">EN DEHORS DU CODE</span><h3>Créer, observer,<br>transmettre.</h3></div><p>Le dessin, la photographie et les projets créatifs nourrissent mon sens de l'observation, de la composition et de l'expérience utilisateur. J'aime aussi rendre les sujets accessibles et aider les autres à s'orienter.</p><div class="beyond-stamp">CURIOSITÉ<br>EN MOUVEMENT ✳</div></div>
+        <div class="beyond"><div><span class="eyebrow">EN DEHORS DU CODE</span><h3>Créer, observer,<br>transmettre.</h3></div><p data-cms="leisure_text">Le dessin, la photographie et les projets créatifs nourrissent mon sens de l'observation, de la composition et de l'expérience utilisateur. J'aime aussi rendre les sujets accessibles et aider les autres à s'orienter.</p><div class="beyond-stamp">CURIOSITÉ<br>EN MOUVEMENT ✳</div></div>
       </div>
     </section>
 
@@ -108,7 +108,7 @@
       document.querySelectorAll('[data-cms-line]').forEach(node => {
         const key = node.dataset.cmsLine, index = Number(node.dataset.lineIndex);
         if (typeof content[key] === 'string') {
-          const lines = content[key].split('\\n').filter(Boolean);
+          const lines = content[key].split('\n').filter(Boolean);
           if (lines[index] !== undefined) node.textContent = lines[index];
         }
       });
