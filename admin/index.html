@@ -1,0 +1,30 @@
+<!doctype html>
+<html lang="fr">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="robots" content="noindex,nofollow">
+  <meta name="theme-color" content="#111114">
+  <title>Administration — Portfolio Kim-Anh Tran</title>
+  <link rel="icon" href="../assets/img/kim-icon.png">
+  <style>
+    :root{color-scheme:dark;--bg:#111114;--panel:#1b1b20;--pink:#ff4fa3;--violet:#8e79ff;--text:#f3f0e9;--muted:#a5a2ad}
+    *{box-sizing:border-box}body{margin:0;background:var(--bg);color:var(--text);font:15px/1.5 system-ui,sans-serif}
+    .top{padding:22px clamp(20px,5vw,72px);border-bottom:1px solid #ffffff20;display:flex;justify-content:space-between;align-items:center;gap:20px}
+    .brand{font-weight:800;letter-spacing:.08em}.brand b{color:var(--pink)}.back{color:var(--text);text-decoration:none;border:1px solid #ffffff35;padding:9px 14px;border-radius:4px}
+    main{max-width:1100px;margin:50px auto;padding:0 24px}h1{font-size:clamp(34px,6vw,64px);line-height:1;margin:0 0 14px;letter-spacing:-.05em}h1 span{color:var(--pink)}.intro{color:var(--muted);max-width:650px;margin-bottom:32px}
+    .notice{border-left:3px solid var(--violet);background:var(--panel);padding:16px 18px;margin:22px 0 30px}.notice strong{color:var(--pink)}
+    #nc-root{min-height:60vh}
+  </style>
+</head>
+<body>
+  <header class="top"><div class="brand">KT <b>/ ADMIN</b></div><a class="back" href="../">← Voir le portfolio</a></header>
+  <main>
+    <h1>Ton espace<br><span>d'administration.</span></h1>
+    <p class="intro">Modifie les textes, les compétences et les projets du portfolio depuis cette interface. Les changements sont enregistrés dans le dépôt GitHub et seront publiés automatiquement après validation.</p>
+    <div class="notice"><strong>Connexion sécurisée :</strong> utilise ton compte GitHub et un jeton personnel à accès limité au dépôt du portfolio. Ne partage jamais ce jeton.</div>
+    <div id="nc-root"></div>
+  </main>
+  <script src="https://unpkg.com/@sveltia/cms/dist/sveltia-cms.js"></script>
+</body>
+</html>
