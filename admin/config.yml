@@ -1,0 +1,57 @@
+backend:
+  name: github
+  repo: tkimanh/tkimanh.github.io
+  branch: main
+  auth_methods:
+    - token
+
+media_folder: assets/uploads
+public_folder: /assets/uploads
+
+locale: fr
+site_url: https://tkimanh.github.io
+
+collections:
+  - name: site
+    label: Contenu du portfolio
+    files:
+      - name: settings
+        label: Textes et liens principaux
+        file: content/site.json
+        format: json
+        fields:
+          - { name: hero_lead, label: Introduction de l'accueil, widget: text }
+          - { name: profile_lead, label: Accroche de la section Profil, widget: text }
+          - { name: profile_paragraph_1, label: Profil — paragraphe 1, widget: text }
+          - { name: profile_paragraph_2, label: Profil — paragraphe 2, widget: text }
+          - { name: linkedin_url, label: URL LinkedIn, widget: string }
+          - { name: github_url, label: URL GitHub, widget: string }
+          - { name: contact_text, label: Texte de contact, widget: text }
+
+          - { name: email, label: Adresse e-mail, widget: string }
+          - { name: phone, label: Numéro de téléphone, widget: string }
+          - { name: show_phone, label: Afficher le numéro de téléphone sur le site, widget: boolean, default: true }
+          - { name: presca_title, label: Expérience Presca — titre, widget: string }
+          - { name: presca_role, label: Expérience Presca — poste et entreprise, widget: string }
+          - { name: logus_title, label: Expérience Logus — titre, widget: string }
+          - { name: logus_role, label: Expérience Logus — poste et entreprise, widget: string }
+          - { name: addeo_title, label: Expérience Addeo — titre, widget: string }
+          - { name: addeo_role, label: Expérience Addeo — poste et entreprise, widget: string }
+          - { name: runic_title, label: Projet Runic Arena — titre, widget: string }
+          - { name: runic_description, label: Projet Runic Arena — description, widget: text }
+          - { name: temma_title, label: Projet Temma — titre, widget: string }
+          - { name: temma_description, label: Projet Temma — description, widget: text }
+          - { name: leisure_text, label: Loisirs et centres d'intérêt, widget: text }
+          - { name: presca_intro, label: presca intro, widget: text }
+          - { name: presca_mail_objective, label: presca mail objective, widget: text }
+          - { name: presca_mail_tasks, label: presca mail tasks, widget: text }
+          - { name: presca_mail_result, label: presca mail result, widget: text }
+          - { name: presca_mail_rex, label: presca mail rex, widget: text }
+          - { name: presca_rse_objective, label: presca rse objective, widget: text }
+          - { name: presca_rse_tasks, label: presca rse tasks, widget: text }
+          - { name: presca_rse_rex, label: presca rse rex, widget: text }
+          - { name: logus_description, label: logus description, widget: text }
+          - { name: logus_tasks, label: logus tasks, widget: text }
+          - { name: addeo_objective, label: addeo objective, widget: text }
+          - { name: addeo_tasks, label: addeo tasks, widget: text }
+          - { name: addeo_rex, label: addeo rex, widget: text }
