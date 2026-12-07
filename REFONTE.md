@@ -27,7 +27,7 @@ Les anciennes feuilles de style et les anciens assets restent dans le dépôt po
 1. Accueil et proposition de valeur
 2. Profil et approche
 3. Expertises : analyse fonctionnelle, modélisation, coordination, qualité/recette
-4. Réalisations professionnelles : Presca, Logus, API/tableau de bord Addeo
+4. Réalisations professionnelles : Presca (deux projets majeurs détaillés), Logus et automatisation / traitement de données chez Addeo
 5. Projets d'études : Runic Arena et Temma
 6. Parcours de formation
 7. Créativité et centres d'intérêt
