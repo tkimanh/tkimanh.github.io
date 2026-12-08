@@ -1,10 +1,9 @@
 /**
  * Configuration Umami du portfolio.
- * Remplacer websiteId par l'identifiant du site créé dans Umami Cloud.
- * Laisser vide désactive entièrement le suivi tant que l'identifiant n'est pas renseigné.
+ * Le suivi est actif uniquement sur le domaine public configuré ci-dessous.
  */
 window.PORTFOLIO_ANALYTICS = {
-  websiteId: "",
+  websiteId: "7b12e794-9a45-4efc-86b4-38d8a25dbf0a",
   scriptUrl: "https://cloud.umami.is/script.js",
   domain: "tkimanh.github.io"
 };
