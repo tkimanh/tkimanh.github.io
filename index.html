@@ -49,6 +49,24 @@
 
     <section class="intro-band"><div class="section-shell intro-inner"><span class="eyebrow">MON APPROCHE</span><p>Transformer des sujets parfois complexes en <em>besoins clairs</em>, en fonctionnalités compréhensibles et en livrables utiles.</p><span class="intro-stamp">CLARTÉ<br>AVANT<br>TOUT.</span></div></section>
 
+    <section class="documents-section" id="documents" hidden aria-labelledby="documents-title">
+      <div class="section-shell documents-inner">
+        <div class="documents-copy">
+          <span class="eyebrow">POUR ALLER PLUS LOIN</span>
+          <h2 id="documents-title">Mes documents<span> ↗</span></h2>
+          <p>Retrouvez mon parcours et une présentation complémentaire de mes réalisations au format PDF.</p>
+        </div>
+        <div class="documents-actions">
+          <a class="document-download document-primary" data-cms-document="cv_pdf" href="#" download hidden>
+            <span><small>MON PARCOURS</small><strong>Télécharger mon CV</strong></span><b aria-hidden="true">↓</b>
+          </a>
+          <a class="document-download" data-cms-document="dossier_pdf" href="#" download hidden>
+            <span><small>MES RÉALISATIONS</small><strong>Dossier complémentaire</strong></span><b aria-hidden="true">↓</b>
+          </a>
+        </div>
+      </div>
+    </section>
+
     <section class="section-shell section-block" id="profil">
       <div class="section-heading"><span class="eyebrow">02 — PROFIL</span><span class="section-note">UN PROFIL À LA CROISÉE DU MÉTIER ET DE LA TECHNIQUE</span></div>
       <div class="profile-grid">
@@ -120,6 +138,17 @@
         const key = node.dataset.cmsLink;
         if (typeof content[key] === 'string' && content[key].startsWith('https://')) node.href = content[key];
       });
+      let hasDocuments = false;
+      document.querySelectorAll('[data-cms-document]').forEach(node => {
+        const path = content[node.dataset.cmsDocument];
+        if (typeof path === 'string' && /^\\/?assets\\/uploads\\/documents\\/[^?#]+\\.pdf$/i.test(path)) {
+          node.href = path.startsWith('/') ? path : '/' + path;
+          node.hidden = false;
+          hasDocuments = true;
+        }
+      });
+      const documentsSection = document.getElementById('documents');
+      if (documentsSection) documentsSection.hidden = !hasDocuments;
     }).catch(() => {});
   </script>
   <script>
