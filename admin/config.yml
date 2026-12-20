@@ -43,6 +43,15 @@ collections:
           - { name: runic_description, label: Projet Runic Arena — description, widget: text }
           - { name: temma_title, label: Projet Temma — titre, widget: string }
           - { name: temma_description, label: Projet Temma — description, widget: text }
+          - { name: agentic_title, label: Projet IA agentique — titre, widget: string }
+          - { name: agentic_role, label: Projet IA agentique — contexte, widget: string }
+          - { name: agentic_description, label: Projet IA agentique — description, widget: text }
+          - { name: agentic_tasks, label: Projet IA agentique — missions, widget: text }
+          - { name: agentic_stack, label: Projet IA agentique — environnement, widget: string }
+          - { name: family_title, label: Aidante familiale — titre, widget: string }
+          - { name: family_role, label: Aidante familiale — période et statut, widget: string }
+          - { name: family_description, label: Aidante familiale — description, widget: text }
+          - { name: family_tasks, label: Aidante familiale — missions, widget: text }
           - { name: leisure_text, label: Loisirs et centres d'intérêt, widget: text }
           - { name: presca_intro, label: presca intro, widget: text }
           - { name: presca_mail_objective, label: presca mail objective, widget: text }
