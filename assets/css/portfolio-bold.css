@@ -15,3 +15,10 @@
 .document-download>b{font:24px var(--display)}
 .documents-section[hidden],.document-download[hidden]{display:none!important}
 @media(max-width:680px){.documents-inner{grid-template-columns:1fr;gap:24px;padding-top:45px;padding-bottom:45px}.document-download{padding:16px}}
+
+/* Quick access to downloadable documents from the contact section */
+.contact-documents{display:flex;flex-wrap:wrap;gap:10px 22px;margin:22px 0 28px}
+.contact-document{display:inline-flex;align-items:center;gap:10px;padding:9px 0;border-bottom:1px solid rgba(17,17,20,.45);font:600 12px var(--body);color:var(--ink);transition:gap .2s,border-color .2s}
+.contact-document:hover{gap:15px;border-color:var(--paper)}
+.contact-document span{font-size:17px;color:var(--paper)}
+.contact-document[hidden]{display:none!important}

@@ -53,15 +53,15 @@
       <div class="section-shell documents-inner">
         <div class="documents-copy">
           <span class="eyebrow">POUR ALLER PLUS LOIN</span>
-          <h2 id="documents-title">Mes documents<span> ↗</span></h2>
-          <p>Retrouvez mon parcours et une présentation complémentaire de mes réalisations au format PDF.</p>
+          <h2 id="documents-title">Mon CV et mon <span>portfolio ↗</span></h2>
+          <p>Consultez ou téléchargez mon CV et mon portfolio au format PDF.</p>
         </div>
         <div class="documents-actions">
           <a class="document-download document-primary" data-cms-document="cv_pdf" href="#" download hidden>
             <span><small>MON PARCOURS</small><strong>Télécharger mon CV</strong></span><b aria-hidden="true">↓</b>
           </a>
-          <a class="document-download" data-cms-document="dossier_pdf" href="#" download hidden>
-            <span><small>MES RÉALISATIONS</small><strong>Dossier complémentaire</strong></span><b aria-hidden="true">↓</b>
+          <a class="document-download" data-cms-document="portfolio_pdf" href="#" download hidden>
+            <span><small>MES PROJETS</small><strong>Voir mon portfolio</strong></span><b aria-hidden="true">↓</b>
           </a>
         </div>
       </div>
@@ -113,7 +113,7 @@
       </div>
     </section>
 
-    <section class="contact-section" id="contact"><div class="section-shell contact-inner"><span class="eyebrow">ET MAINTENANT ?</span><h2>Un besoin à<br><span>clarifier ?</span></h2><p data-cms="contact_text">Vous cherchez un profil capable de faire le lien entre les équipes métier et techniques ? Échangeons.</p><div class="contact-details"><a data-cms="email" data-cms-email data-umami-event="Contact - Email" href="mailto:kt.kimanh.tran@gmail.com">kt.kimanh.tran@gmail.com</a><a data-cms-phone data-cms-phone-link data-umami-event="Contact - Telephone" href="tel:0768561434">07.68.56.14.34</a></div><a class="button button-lime" href="https://www.linkedin.com/in/kim-anh-tran-cdi-bordeaux/" data-cms-link="linkedin_url" data-umami-event="Contact - LinkedIn" target="_blank" rel="noopener noreferrer">Me contacter sur LinkedIn <span>↗</span></a><div class="contact-orbit">LET'S<br>CONNECT</div></div></section>
+    <section class="contact-section" id="contact"><div class="section-shell contact-inner"><span class="eyebrow">ET MAINTENANT ?</span><h2>Un besoin à<br><span>clarifier ?</span></h2><p data-cms="contact_text">Vous cherchez un profil capable de faire le lien entre les équipes métier et techniques ? Échangeons.</p><div class="contact-details"><a data-cms="email" data-cms-email data-umami-event="Contact - Email" href="mailto:kt.kimanh.tran@gmail.com">kt.kimanh.tran@gmail.com</a><a data-cms-phone data-cms-phone-link data-umami-event="Contact - Telephone" href="tel:0768561434">07.68.56.14.34</a></div><div class="contact-documents" aria-label="Documents à consulter"><a class="contact-document" data-cms-document="cv_pdf" data-umami-event="Contact - CV PDF" href="#" download hidden>Télécharger mon CV <span aria-hidden="true">↗</span></a><a class="contact-document" data-cms-document="portfolio_pdf" data-umami-event="Contact - Portfolio PDF" href="#" download hidden>Voir mon portfolio <span aria-hidden="true">↗</span></a></div><a class="button button-lime" href="https://www.linkedin.com/in/kim-anh-tran-cdi-bordeaux/" data-cms-link="linkedin_url" data-umami-event="Contact - LinkedIn" target="_blank" rel="noopener noreferrer">Me contacter sur LinkedIn <span>↗</span></a><div class="contact-orbit">LET'S<br>CONNECT</div></div></section>
   </main>
 
   <footer class="site-footer"><a class="brand footer-brand" href="#accueil"><span class="brand-mark">KT</span><span>KIM-ANH TRAN<span class="brand-sub">BUSINESS ANALYST TECHNIQUE</span></span></a><div class="footer-links"><a href="mailto:kt.kimanh.tran@gmail.com" data-umami-event="Footer - Email">Email ↗</a><a data-cms-phone data-umami-event="Footer - Telephone" href="tel:0768561434">Téléphone ↗</a><a href="https://www.linkedin.com/in/kim-anh-tran-cdi-bordeaux/" data-umami-event="Footer - LinkedIn" target="_blank" rel="noopener noreferrer">LinkedIn ↗</a><a href="https://github.com/tkimanh" data-cms-link="github_url" target="_blank" rel="noopener noreferrer">GitHub ↗</a><a href="#accueil">Retour en haut ↑</a></div><small>© <span id="year">2026</span> Kim-Anh Tran · Portfolio</small></footer>
@@ -141,8 +141,8 @@
       let hasDocuments = false;
       document.querySelectorAll('[data-cms-document]').forEach(node => {
         const path = content[node.dataset.cmsDocument];
-        if (typeof path === 'string' && (path.startsWith('/assets/uploads/documents/') || path.startsWith('assets/uploads/documents/')) && path.toLowerCase().endsWith('.pdf')) {
-          node.href = path.startsWith('/') ? path : '/' + path;
+        if (typeof path === 'string' && (path.startsWith('/assets/pdf/') || path.startsWith('assets/pdf/') || path.startsWith('/content/assets/uploads/documents/') || path.startsWith('content/assets/uploads/documents/')) && path.toLowerCase().endsWith('.pdf')) {
+          node.href = encodeURI(path.startsWith('/') ? path : '/' + path);
           node.hidden = false;
           hasDocuments = true;
         }

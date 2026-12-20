@@ -31,8 +31,8 @@ collections:
           - { name: email, label: Adresse e-mail, widget: string }
           - { name: phone, label: Numéro de téléphone, widget: string }
           - { name: show_phone, label: Afficher le numéro de téléphone sur le site, widget: boolean, default: true }
-          - { name: cv_pdf, label: CV au format PDF, widget: file, required: false, media_folder: assets/uploads/documents, public_folder: /assets/uploads/documents }
-          - { name: dossier_pdf, label: Dossier complémentaire au format PDF, widget: file, required: false, media_folder: assets/uploads/documents, public_folder: /assets/uploads/documents }
+          - { name: cv_pdf, label: CV au format PDF, widget: file, required: false, media_folder: content/assets/uploads/documents, public_folder: /content/assets/uploads/documents }
+          - { name: portfolio_pdf, label: Portfolio au format PDF, widget: file, required: false, media_folder: content/assets/uploads/documents, public_folder: /content/assets/uploads/documents }
           - { name: presca_title, label: Expérience Presca — titre, widget: string }
           - { name: presca_role, label: Expérience Presca — poste et entreprise, widget: string }
           - { name: logus_title, label: Expérience Logus — titre, widget: string }
