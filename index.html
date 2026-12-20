@@ -119,7 +119,7 @@
   <footer class="site-footer"><a class="brand footer-brand" href="#accueil"><span class="brand-mark">KT</span><span>KIM-ANH TRAN<span class="brand-sub">BUSINESS ANALYST TECHNIQUE</span></span></a><div class="footer-links"><a href="mailto:kt.kimanh.tran@gmail.com" data-umami-event="Footer - Email">Email ↗</a><a data-cms-phone data-umami-event="Footer - Telephone" href="tel:0768561434">Téléphone ↗</a><a href="https://www.linkedin.com/in/kim-anh-tran-cdi-bordeaux/" data-umami-event="Footer - LinkedIn" target="_blank" rel="noopener noreferrer">LinkedIn ↗</a><a href="https://github.com/tkimanh" data-cms-link="github_url" target="_blank" rel="noopener noreferrer">GitHub ↗</a><a href="#accueil">Retour en haut ↑</a></div><small>© <span id="year">2026</span> Kim-Anh Tran · Portfolio</small></footer>
 
   <script>
-    fetch('content/site.json?v=1').then(response => response.ok ? response.json() : null).then(content => {
+    fetch('content/site.json?v=' + Date.now()).then(response => response.ok ? response.json() : null).then(content => {
       if (!content) return;
       document.querySelectorAll('[data-cms]').forEach(node => {
         const key = node.dataset.cms;
