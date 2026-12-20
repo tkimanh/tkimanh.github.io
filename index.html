@@ -53,15 +53,15 @@
       <div class="section-shell documents-inner">
         <div class="documents-copy">
           <span class="eyebrow">POUR ALLER PLUS LOIN</span>
-          <h2 id="documents-title">Mes documents<span> ↗</span></h2>
-          <p>Retrouvez mon parcours et une présentation complémentaire de mes réalisations au format PDF.</p>
+          <h2 id="documents-title">Mon CV et mon <span>portfolio ↗</span></h2>
+          <p>Consultez ou téléchargez mon CV et mon portfolio au format PDF.</p>
         </div>
         <div class="documents-actions">
           <a class="document-download document-primary" data-cms-document="cv_pdf" href="#" download hidden>
             <span><small>MON PARCOURS</small><strong>Télécharger mon CV</strong></span><b aria-hidden="true">↓</b>
           </a>
-          <a class="document-download" data-cms-document="dossier_pdf" href="#" download hidden>
-            <span><small>MES RÉALISATIONS</small><strong>Dossier complémentaire</strong></span><b aria-hidden="true">↓</b>
+          <a class="document-download" data-cms-document="portfolio_pdf" href="#" download hidden>
+            <span><small>MES PROJETS</small><strong>Voir mon portfolio</strong></span><b aria-hidden="true">↓</b>
           </a>
         </div>
       </div>
@@ -141,8 +141,8 @@
       let hasDocuments = false;
       document.querySelectorAll('[data-cms-document]').forEach(node => {
         const path = content[node.dataset.cmsDocument];
-        if (typeof path === 'string' && (path.startsWith('/assets/uploads/documents/') || path.startsWith('assets/uploads/documents/')) && path.toLowerCase().endsWith('.pdf')) {
-          node.href = path.startsWith('/') ? path : '/' + path;
+        if (typeof path === 'string' && (path.startsWith('/assets/pdf/') || path.startsWith('assets/pdf/')) && path.toLowerCase().endsWith('.pdf')) {
+          node.href = encodeURI(path.startsWith('/') ? path : '/' + path);
           node.hidden = false;
           hasDocuments = true;
         }
