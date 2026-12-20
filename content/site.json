@@ -1,5 +1,5 @@
 {
-  "hero_lead": "Je suis Kim-Anh Tran, Business Analyst technique. Je fais le lien entre les enjeux métier, les équipes techniques et les solutions concrètes.",
+  "hero_lead": "Je suis Kim-Anh Tran, Business Analyst technique. Je fais le lien entre les enjeux métier, les équipes techniques et les solutions concrètes. Disponible pour un CDI immédiatement en tant que Business Analyst technique sur Bordeaux et dans un rayon de 15 km.",
   "profile_lead": "Mon parcours en informatique m'a donné une double lecture : comprendre les contraintes techniques et garder le cap sur l'usage.",
   "profile_paragraph_1": "Au fil de mes expériences, j'ai travaillé sur l'analyse de besoins, la rédaction de spécifications et de user stories, la modélisation de processus, le suivi de backlog, le chiffrage et la recette fonctionnelle.",
   "profile_paragraph_2": "J'apprécie particulièrement les environnements où il faut écouter, poser les bonnes questions, organiser l'information et faciliter la collaboration entre interlocuteurs.",
@@ -10,6 +10,7 @@
   "phone": "07.68.56.14.34",
   "show_phone": true,
   "cv_pdf": "content/assets/uploads/documents/CV_BA_KimAnhTran (3).pdf",
+  "portfolio_pdf": "content/assets/uploads/documents/Portfolio de projets_20261220_112838_0000.pdf",
   "presca_title": "Presca — Produit interne Santé, Sécurité & RSE",
   "presca_role": "Capi Consult · Analyse fonctionnelle & contribution technique",
   "logus_title": "Logus — Solution du secteur social & médico-social",
@@ -33,6 +34,5 @@
   "logus_tasks": "Analyse et qualification des anomalies\nCorrections et vérifications fonctionnelles\nPrise en compte des usages propres au secteur",
   "addeo_objective": "Automatiser des scripts pour gagner du temps et générer une base de données à partir de données traitées.",
   "addeo_tasks": "Remettre en fonctionnement le processus de récupération des nouvelles données depuis différentes sources\nAutomatiser la récupération et l'ajout des données dans une base de données\nGénérer des racines et des lemmes avec la bibliothèque Python FrenchLefffLemmatizer\nRestituer les données dans un tableau de bord avec Vue.js et Vuetify",
-  "addeo_rex": "Automatisation de scripts, débogage en Python et traitement de données à grande échelle.",
-  "portfolio_pdf": "content/assets/uploads/documents/Portfolio de projets_20261220_112838_0000.pdf"
+  "addeo_rex": "Automatisation de scripts, débogage en Python et traitement de données à grande échelle."
 }
