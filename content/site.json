@@ -10,7 +10,6 @@
   "phone": "07.68.56.14.34",
   "show_phone": true,
   "cv_pdf": "/assets/uploads/documents/CV_BA_KimAnhTran (3).pdf",
-  "dossier_pdf": "/assets/uploads/documents/Portfolio de projets_20261220_105916_0000.pdf",
   "presca_title": "Presca — Produit interne Santé, Sécurité & RSE",
   "presca_role": "Capi Consult · Analyse fonctionnelle & contribution technique",
   "logus_title": "Logus — Solution du secteur social & médico-social",
@@ -34,5 +33,6 @@
   "logus_tasks": "Analyse et qualification des anomalies\nCorrections et vérifications fonctionnelles\nPrise en compte des usages propres au secteur",
   "addeo_objective": "Automatiser des scripts pour gagner du temps et générer une base de données à partir de données traitées.",
   "addeo_tasks": "Remettre en fonctionnement le processus de récupération des nouvelles données depuis différentes sources\nAutomatiser la récupération et l'ajout des données dans une base de données\nGénérer des racines et des lemmes avec la bibliothèque Python FrenchLefffLemmatizer\nRestituer les données dans un tableau de bord avec Vue.js et Vuetify",
-  "addeo_rex": "Automatisation de scripts, débogage en Python et traitement de données à grande échelle."
+  "addeo_rex": "Automatisation de scripts, débogage en Python et traitement de données à grande échelle.",
+  "portfolio_pdf": ""
 }
