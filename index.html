@@ -141,7 +141,7 @@
       let hasDocuments = false;
       document.querySelectorAll('[data-cms-document]').forEach(node => {
         const path = content[node.dataset.cmsDocument];
-        if (typeof path === 'string' && /^\\/?assets\\/uploads\\/documents\\/[^?#]+\\.pdf$/i.test(path)) {
+        if (typeof path === 'string' && (path.startsWith('/assets/uploads/documents/') || path.startsWith('assets/uploads/documents/')) && path.toLowerCase().endsWith('.pdf')) {
           node.href = path.startsWith('/') ? path : '/' + path;
           node.hidden = false;
           hasDocuments = true;
