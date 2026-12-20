@@ -22,3 +22,19 @@
 .contact-document:hover{gap:15px;border-color:var(--paper)}
 .contact-document span{font-size:17px;color:var(--paper)}
 .contact-document[hidden]{display:none!important}
+
+/* Additional personal project and family experience */
+.student-projects{grid-template-columns:.62fr 1fr 1fr 1.35fr;align-items:start}
+.student-projects>div:first-child{grid-column:auto}
+.student-project.agentic-project{border-left:1px solid var(--line);padding-left:23px}
+.agentic-project p,.family-experience span{font-size:12px;color:#aaa69f}
+.agentic-project .case-subhead{margin-top:14px}
+.agentic-project ul,.family-tasks{padding-left:17px;margin:8px 0 0}
+.agentic-project li,.family-tasks li{font-size:11px;color:#aaa69f;padding:3px 0}
+.timeline-subheading{margin-top:55px;padding-bottom:14px;border-bottom:1px solid var(--line)}
+.family-experience{display:grid;grid-template-columns:170px 1fr;gap:35px;padding:25px 0;border-bottom:1px solid var(--line);max-width:850px;margin:0 auto}
+.family-experience h3{font:600 22px var(--display);margin:0}
+.family-experience p{font:11px var(--mono);color:var(--pink);margin:7px 0}
+.family-experience .family-tasks{display:grid;grid-template-columns:1fr 1fr;gap:0 24px;margin-top:12px}
+@media(max-width:900px){.student-projects{grid-template-columns:1fr 1fr}.student-projects>div:first-child{grid-column:1/-1}.student-project.agentic-project{grid-column:1/-1;border-left:0;border-top:1px solid var(--line);padding:18px 0 0}}
+@media(max-width:680px){.student-projects{grid-template-columns:1fr}.student-projects>div:first-child{grid-column:auto}.student-project.agentic-project{grid-column:auto}.family-experience{grid-template-columns:1fr;gap:10px}.family-experience .family-tasks{grid-template-columns:1fr}}
