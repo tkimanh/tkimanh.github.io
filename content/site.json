@@ -34,5 +34,14 @@
   "logus_tasks": "Analyse et qualification des anomalies\nCorrections et vérifications fonctionnelles\nPrise en compte des usages propres au secteur",
   "addeo_objective": "Automatiser des scripts pour gagner du temps et générer une base de données à partir de données traitées.",
   "addeo_tasks": "Remettre en fonctionnement le processus de récupération des nouvelles données depuis différentes sources\nAutomatiser la récupération et l'ajout des données dans une base de données\nGénérer des racines et des lemmes avec la bibliothèque Python FrenchLefffLemmatizer\nRestituer les données dans un tableau de bord avec Vue.js et Vuetify",
-  "addeo_rex": "Automatisation de scripts, débogage en Python et traitement de données à grande échelle."
+  "addeo_rex": "Automatisation de scripts, débogage en Python et traitement de données à grande échelle.",
+  "agentic_title": "Pilotage de projet avec IA agentique",
+  "agentic_role": "Projet personnel en cours · Application mobile multiplateforme",
+  "agentic_description": "Pilotage d’un projet d’application mobile réalisé en collaboration avec un agent IA chargé de la mise en œuvre technique. Je définis les objectifs et les besoins, donne les orientations à l’agent et supervise les résultats, sans exposer le produit ni ses fonctionnalités.",
+  "agentic_tasks": "Définition des objectifs et des besoins fonctionnels\nRédaction des consignes et orientations transmises à l’agent IA\nAnalyse et relecture des spécifications produites\nVérification de la cohérence entre les besoins et les réalisations\nSuivi itératif du développement et ajustement des instructions\nUtilisation de connecteurs pour faire interagir les outils de travail",
+  "agentic_stack": "IA agentique · React Native · Expo · Connecteurs",
+  "family_title": "Aidante familiale — gestion administrative",
+  "family_role": "Autre expérience · Juillet 2014 – Aujourd’hui",
+  "family_description": "Accompagnement au quotidien et prise en charge de démarches administratives, avec organisation et suivi de dossiers dans la durée.",
+  "family_tasks": "Gestion de démarches administratives et fiscales\nConstitution, organisation et suivi de dossiers\nCoordination avec différents interlocuteurs et organismes\nGestion des priorités et suivi de situations complexes"
 }
